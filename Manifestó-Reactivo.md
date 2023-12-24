@@ -1,6 +1,6 @@
 Los sistemas informáticos más grandes del mundo hoy en dia aplican este principio (Reactive Manifesto) en la elaboración de sus arquitecturas con el fin de atiender las necesidades de miles de millones de usuarios diariamente.
 
-### ¿Qué es Reactive Manifesto?
+### ¿Qué es Manifesto Reactivo?
 
 En primer instancia el Reactive Manifesto o Manifiesto Reactivo es el documento que define los principios fundamentales de la programación reactiva que fue lanzado en el año 2013 por un grupo de desarrolladores liderado por Jonas Boner, publicaron en un blog explicando las razones detrás del manifiesto.
 
