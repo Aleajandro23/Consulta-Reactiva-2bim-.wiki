@@ -1,0 +1,1 @@
+Los frameworks de programación reactiva ofrecen herramientas para trabajar con flujos de datos de manera asincrónica, reaccionar a los cambios de manera eficiente y mejorar el rendimiento de las aplicaciones.
