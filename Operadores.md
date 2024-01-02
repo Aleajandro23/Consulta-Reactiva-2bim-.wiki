@@ -1,0 +1,1 @@
+Cuando se habla de programación reactiva se habla de operadores, ven algo que nos permita hacer mapeo, reducciones, etc. Hay que consultar los operadores que nos permiten hacer la programación reactiva.
