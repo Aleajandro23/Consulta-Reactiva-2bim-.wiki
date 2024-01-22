@@ -1,24 +1,39 @@
 ```
+package com.mycompany.investigacion2b;
+import io.reactivex.rxjava3.core.Observable;
+import io.reactivex.rxjava3.core.Observer;
+import io.reactivex.rxjava3.disposables.Disposable;
 
-import akka.actor.ActorSystem
-import akka.stream.scaladsl._
+public class EjemploReactiveX {
+    public static void main(String[] args) {
+        // Creamos el Observable
+        Observable<String> sujeto = Observable.just("HOLAA!!");
 
-// Necesitamos un ActorSystem para alojar nuestros Actores
-implicit val system = ActorSystem("reactive-programming")
-import system.dispatcher // para ejecución asíncrona
+        // Creamos el Observer
+        Observer<String> observador = new Observer<String>() {
+            @Override
+            public void onSubscribe(Disposable d) {
+            }
 
-// Creamos una fuente que emitirá los números del 1 al 100
-val source = Source(1 to 100)
+            @Override
+            public void onNext(String mensaje) {
+                System.out.println("Observador recibió: " + mensaje);
+            }
 
-// Creamos un flujo (Flow) que multiplica por 2
-val flow = Flow[Int].map(x => x * 2)
+            @Override
+            public void onError(Throwable e) {
+            }
 
-// Creamos un sumidero (Sink) que imprime los números
-val sink = Sink.foreachInt
+            @Override
+            public void onComplete() {
+                System.out.println("¡Terminado!");
+            }
+        };
 
-// Conectamos la fuente al sumidero a través del flujo y ejecutamos el flujo
-val runnable = source.via(flow).to(sink)
-runnable.run()
+        // El sujeto envía un mensaje al observador
+        sujeto.subscribe(observador);
+    }
+}
 
 ---------------------------------------------------------------------------
 
@@ -57,7 +72,7 @@ val observador = system.actorOf(Props[Observador], "observador")
 val sujeto = system.actorOf(Props[Sujeto], "sujeto")
 
 // El sujeto envía un mensaje
-sujeto ! Mensaje("Hola Sujeto")
+sujeto ! Mensaje("HOLAA!!")
 
 
 
