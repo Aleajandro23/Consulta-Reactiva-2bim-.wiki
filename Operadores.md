@@ -85,12 +85,12 @@ Estos operadores son ampliamente utilizados en bibliotecas y frameworks reactivo
 
 ### Bibliografia:
 
-[1] https://manualatlas.psicologiasocial.eu/atlasti7.html
+https://manualatlas.psicologiasocial.eu/atlasti7.html
 
-[2] https://www.talkwalker.com/es/blog/guia-completa-para-analisis-de-redes-sociales
+https://www.talkwalker.com/es/blog/guia-completa-para-analisis-de-redes-sociales
 
-[3] https://www.doonamis.com/que-es-la-programacion-reactiva/
+https://www.doonamis.com/que-es-la-programacion-reactiva/
 
-[4] http://ferestrepoca.github.io/paradigmas-de-programacion/reactive/reactive_teoria/index.html
+http://ferestrepoca.github.io/paradigmas-de-programacion/reactive/reactive_teoria/index.html
 
-[5] https://slashmobility.com/blog/2019/09/programacion-reactiva/
+https://slashmobility.com/blog/2019/09/programacion-reactiva/
