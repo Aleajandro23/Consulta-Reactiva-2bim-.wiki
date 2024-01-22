@@ -15,7 +15,7 @@ Ampliamente utilizado en la producción para programación reactiva en Java. Es 
     Fuente: [RXJAVA](https://squareup.com/us/es/townsquare/onboarding-process).
 ***
 ***
-![image](https://github.com/Aleajandro23/Consulta-Reactiva-2bim-/assets/115765047/783e5c82-5534-466a-8cb9-22ab5b938275)
+![image](https://github.com/Aleajandro23/Consulta-Reactiva-2bim-/assets/115765047/e516a2f2-cac7-4671-9853-a1d9498971d4)
 
 3. Combine: Combine es un framework de Apple que se introdujo en iOS 13 y versiones posteriores. Proporciona una forma elegante y poderosa de trabajar con flujos de datos y eventos en Swift. Combine combina los principios de la programación funcional y reactiva para facilitar el procesamiento de eventos y la transformación de datos. Es utilizado en el desarrollo de aplicaciones que utilizan SwiftUI, ya que tipos como ObservableObject y Property Wrappers como @Published utilizan Combine internamente. Es un framework poderoso para responder dinámicamente a los cambios de valores a lo largo del tiempo.
 
